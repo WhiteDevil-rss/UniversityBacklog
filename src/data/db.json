@@ -1,0 +1,184 @@
+{
+  "requests": [
+    {
+      "id": 1774514179622,
+      "student": "Test_Student",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.01",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T08:36:19.622Z",
+      "newMarks": 30,
+      "resolvedAt": "2026-03-26T08:36:31.872Z"
+    },
+    {
+      "id": 1774514338006,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T08:38:58.006Z",
+      "newMarks": 33,
+      "resolvedAt": "2026-03-26T08:39:11.019Z"
+    },
+    {
+      "id": 1774514699204,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T08:44:59.204Z",
+      "newMarks": 100,
+      "resolvedAt": "2026-03-26T08:45:23.121Z"
+    },
+    {
+      "id": 1774514746421,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T08:45:46.421Z",
+      "newMarks": 10,
+      "resolvedAt": "2026-03-26T08:46:00.374Z"
+    },
+    {
+      "id": 1774514792470,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T08:46:32.470Z",
+      "newMarks": 11,
+      "resolvedAt": "2026-03-26T08:46:57.024Z"
+    },
+    {
+      "id": 1774515097741,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T08:51:37.741Z",
+      "newMarks": 35,
+      "resolvedAt": "2026-03-26T08:52:04.270Z"
+    },
+    {
+      "id": 1774515171717,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.01",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T08:52:51.717Z",
+      "newMarks": 31,
+      "resolvedAt": "2026-03-26T08:53:25.162Z"
+    },
+    {
+      "id": 1774515438379,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.5",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T08:57:18.379Z",
+      "newMarks": 35,
+      "resolvedAt": "2026-03-26T08:58:04.789Z"
+    },
+    {
+      "id": 1774516025568,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T09:07:05.568Z",
+      "newMarks": 29,
+      "resolvedAt": "2026-03-26T09:07:29.020Z"
+    },
+    {
+      "id": 1774516817531,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T09:20:17.531Z",
+      "newMarks": 29,
+      "resolvedAt": "2026-03-26T09:20:36.088Z"
+    },
+    {
+      "id": 1774516871479,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T09:21:11.479Z",
+      "newMarks": 31,
+      "resolvedAt": "2026-03-26T09:21:31.798Z"
+    },
+    {
+      "id": 1774516931282,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "REFUNDED",
+      "timestamp": "2026-03-26T09:22:11.282Z",
+      "newMarks": 41,
+      "resolvedAt": "2026-03-26T09:23:01.383Z"
+    },
+    {
+      "id": 1774516944981,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS203",
+      "currentMarks": 31,
+      "feePaid": "0.5",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T09:22:24.981Z",
+      "newMarks": 31,
+      "resolvedAt": "2026-03-26T09:23:20.831Z"
+    },
+    {
+      "id": 1774518505471,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T09:48:25.471Z",
+      "newMarks": 16,
+      "resolvedAt": "2026-03-26T09:48:57.268Z"
+    },
+    {
+      "id": 1774518508867,
+      "student": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "subjectCode": "CS201",
+      "currentMarks": 28,
+      "feePaid": "0.5",
+      "status": "COMPLETED",
+      "timestamp": "2026-03-26T09:48:28.867Z",
+      "newMarks": 28,
+      "resolvedAt": "2026-03-26T09:48:40.563Z"
+    }
+  ],
+  "marks": {
+    "0x70997970C51812dc3A010C7d01b50e0d17dc79C8": {
+      "CS201": 16,
+      "CS202": 45,
+      "CS203": 31
+    },
+    "Test_Student": {
+      "CS201": 30
+    }
+  },
+  "balances": {
+    "0x70997970C51812dc3A010C7d01b50e0d17dc79C8": 7.49,
+    "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266": 52.51,
+    "ESCROW": 0
+  }
+}

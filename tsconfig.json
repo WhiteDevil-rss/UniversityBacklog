@@ -18,9 +18,14 @@
         "name": "next"
       }
     ],
+    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"]
-    }
+    },
+    "types": ["node", "mocha", "chai", "@nomicfoundation/hardhat-ethers"]
+  },
+  "ts-node": {
+    "esm": true
   },
   "include": [
     "next-env.d.ts",
